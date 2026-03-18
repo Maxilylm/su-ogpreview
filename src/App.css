@@ -1,0 +1,353 @@
+.app {
+  padding: 32px 0 64px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: var(--text);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Form */
+.form-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  position: sticky;
+  top: 20px;
+}
+
+.form-section h2 {
+  font-size: 1.1rem;
+  color: var(--text-h);
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+
+.form-section label {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.form-section label > span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text);
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.warn {
+  color: var(--warn);
+  font-weight: 600;
+}
+
+.form-section input,
+.form-section textarea,
+.form-section select {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-h);
+  font-size: 0.9rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-section input:focus,
+.form-section textarea:focus,
+.form-section select:focus {
+  border-color: var(--accent);
+}
+
+.form-section textarea {
+  resize: vertical;
+}
+
+.copy-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 16px;
+}
+
+.copy-btn:hover {
+  background: var(--accent-hover);
+}
+
+.code-block {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 0.7rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+  color: var(--text);
+  margin: 0;
+}
+
+/* Previews */
+.preview-section h2 {
+  font-size: 1.1rem;
+  color: var(--text-h);
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+
+.preview-card {
+  margin-bottom: 24px;
+}
+
+.preview-card h3 {
+  font-size: 0.85rem;
+  color: var(--text);
+  margin: 0 0 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.img-placeholder {
+  width: 100%;
+  height: 100%;
+  background: var(--bg-input);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Google Preview */
+.google-preview {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.google-url {
+  font-size: 0.8rem;
+  color: #202124;
+  margin-bottom: 4px;
+}
+
+.google-title {
+  font-size: 1.15rem;
+  color: #1a0dab;
+  margin-bottom: 4px;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.google-title:hover {
+  text-decoration: underline;
+}
+
+.google-desc {
+  font-size: 0.85rem;
+  color: #4d5156;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Twitter Preview */
+.twitter-preview {
+  background: #000;
+  border: 1px solid #2f3336;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.twitter-preview .twitter-img-wrap {
+  width: 100%;
+  aspect-ratio: 1200/628;
+  overflow: hidden;
+}
+
+.twitter-preview .twitter-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.twitter-preview .twitter-body {
+  padding: 12px;
+}
+
+.twitter-domain {
+  font-size: 0.8rem;
+  color: #71767b;
+}
+
+.twitter-title {
+  font-size: 0.95rem;
+  color: #e7e9ea;
+  line-height: 1.3;
+  margin-top: 2px;
+}
+
+.twitter-desc {
+  font-size: 0.85rem;
+  color: #71767b;
+  margin-top: 2px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Twitter summary (small card) */
+.twitter-summary {
+  display: flex;
+  flex-direction: row;
+}
+
+.twitter-summary .twitter-sm-img {
+  width: 130px;
+  min-height: 130px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.twitter-summary .twitter-sm-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.twitter-summary .twitter-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* LinkedIn Preview */
+.linkedin-preview {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.linkedin-img-wrap {
+  width: 100%;
+  aspect-ratio: 1200/628;
+  overflow: hidden;
+}
+
+.linkedin-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.linkedin-body {
+  padding: 12px 16px;
+  background: #f3f2ef;
+}
+
+.linkedin-title {
+  font-size: 0.9rem;
+  color: rgba(0,0,0,0.9);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.linkedin-source {
+  font-size: 0.75rem;
+  color: rgba(0,0,0,0.6);
+  margin-top: 4px;
+}
+
+/* Facebook Preview */
+.facebook-preview {
+  background: #242526;
+  border: 1px solid #3e4042;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.facebook-img-wrap {
+  width: 100%;
+  aspect-ratio: 1200/628;
+  overflow: hidden;
+}
+
+.facebook-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.facebook-body {
+  padding: 12px 16px;
+  background: #3a3b3c;
+}
+
+.facebook-domain {
+  font-size: 0.75rem;
+  color: #b0b3b8;
+  letter-spacing: 0.5px;
+}
+
+.facebook-title {
+  font-size: 0.95rem;
+  color: #e4e6eb;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 4px;
+}
+
+.facebook-desc {
+  font-size: 0.8rem;
+  color: #b0b3b8;
+  margin-top: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
